@@ -121,6 +121,7 @@
         <button class="filter-chip is-active" type="button" data-category="all">All</button>
         <button class="filter-chip" type="button" data-category="workflows">Workflows</button>
         <button class="filter-chip" type="button" data-category="security">Security &amp; Infra</button>
+        <button class="filter-chip" type="button" data-category="privacy">Privacy</button>
         <button class="filter-chip" type="button" data-category="career">Career Systems</button>
       </div>
 
@@ -132,13 +133,13 @@
         <input
           id="guide-search-input"
           type="search"
-          placeholder="Filter guides (e.g. PHP, security, resume, audit)..."
+          placeholder="Filter guides (e.g. privacy, PHP, security, resume)..."
           autocomplete="off"
         />
       </label>
     </div>
 
-    <p class="guide-count" id="guide-count-label">2 published guides</p>
+    <p class="guide-count" id="guide-count-label">3 published guides</p>
 
     <!-- Guide Grid -->
     <div class="guide-grid">
@@ -181,9 +182,29 @@
           <span class="guide-arrow" aria-hidden="true">&rarr;</span>
         </div>
       </a>
+
+      <!-- ERASE Data Broker Removal Card -->
+      <a
+        class="guide-card"
+        href="./guides/erase-data-brokers/"
+        data-category="privacy"
+      >
+        <div>
+          <div class="guide-card-meta">
+            <span class="spec-id">SPEC // 03</span>
+            <span class="guide-category">privacy</span>
+            <span class="guide-free">Verified Free</span>
+          </div>
+          <h3>ERASE: Delete Yourself From 1,000+ Data Brokers for Free</h3>
+        </div>
+        <div class="guide-card-bottom">
+          <p>Send legal delete requests to 1,125 data brokers from your own email with Delistd and 4 Claude prompts. Same job as DeleteMe's $129/year, for $0.</p>
+          <span class="guide-arrow" aria-hidden="true">&rarr;</span>
+        </div>
+      </a>
     </div>
 
-    <p class="guide-empty" id="guide-empty-state">No guides found matching that query. Try searching "security", "PHP", or "resume"!</p>
+    <p class="guide-empty" id="guide-empty-state">No guides found matching that query. Try searching "privacy", "security", or "resume"!</p>
 
     <!-- Engineering Roadmap Preview -->
     <div class="roadmap-card">

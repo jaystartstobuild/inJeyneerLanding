@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ERASE: Delete Yourself From 1,000+ Data Brokers for Free | inJeyneer</title>
+  <meta name="description" content="Get your name, address and phone number removed from 1,000+ data brokers for $0 using Delistd, a free open-source tool, with Claude doing the setup." />
+
+  <!-- Open Graph / Meta -->
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="ERASE: Delete Yourself From 1,000+ Data Brokers for Free | inJeyneer" />
+  <meta property="og:description" content="Get your name, address and phone number removed from 1,000+ data brokers for $0 using Delistd, a free open-source tool, with Claude doing the setup." />
+  <meta property="og:image" content="../../assets/hero-photo.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="icon" type="image/png" href="../../assets/mini-figure.png" />
+  <link rel="stylesheet" href="../../styles.css" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header">
+    <a class="wordmark" href="../../" aria-label="inJeyneer home">
+      <img src="../../assets/pixel-character.png" alt="Jey leaning on inJeyneer" class="leaning-pixel-guy" width="31" height="52" />
+      <div class="wordmark-title">
+        <span>inJeyneer</span>
+      </div>
+    </a>
+    <nav class="site-nav" aria-label="Primary navigation">
+      <a class="nav-link" href="../../#guides">Guides</a>
+      <a class="nav-link" href="../../about/">About</a>
+    </nav>
+  </header>
+
+  <!-- Guide Hero -->
+  <article>
+    <header class="guide-page-hero">
+      <div class="guide-hero-grid">
+        <div class="guide-hero-copy">
+          <a class="guide-back-link" href="../../#guides">&larr; Back to all guides</a>
+          <div class="guide-kicker">
+            <span>SPEC // 03</span>
+            <span>Privacy &middot; Day 47 of 100</span>
+          </div>
+          <h1>ERASE: Delete Yourself From 1,000+ Data Brokers for Free</h1>
+          <p class="guide-page-description">
+            Data brokers like Spokeo, Whitepages and BeenVerified collect your name, address, phone number and relatives, then sell that profile to anyone who pays. Services like DeleteMe charge <strong>$129 a year</strong> to send removal requests for you. This guide does the same job for <strong>$0</strong>.
+          </p>
+        </div>
+
+        <!-- Spec summary box -->
+        <aside class="guide-spec-box" aria-label="Specification Summary">
+          <div class="guide-spec-header">
+            <span>Removal Pipeline</span>
+            <span>$0 &middot; MIT</span>
+          </div>
+          <ul>
+            <li><span>01</span> Find who's selling you</li>
+            <li><span>02</span> Email every broker a delete request</li>
+            <li><span>03</span> Fill forms &amp; click confirmations</li>
+            <li><span>04</span> Re-send so you stay deleted</li>
+          </ul>
+        </aside>
+      </div>
+    </header>
+
+    <!-- Guide Workspace Layout -->
+    <div class="guide-workspace">
+      <!-- Sticky Sidebar Rail -->
+      <aside class="guide-workspace-rail" aria-label="Execution Summary">
+        <div class="rail-kicker">Removal Pipeline</div>
+        <h2>4 Prompts.<br />$0 a Year.</h2>
+        <ol>
+          <li><a href="#results" style="color: inherit;">00. My Results</a></li>
+          <li><a href="#prompt-1" style="color: inherit;">01. Find Who's Selling You</a></li>
+          <li><a href="#prompt-2" style="color: inherit;">02. Send Delete Requests</a></li>
+          <li><a href="#prompt-3" style="color: inherit;">03. Handle the Forms</a></li>
+          <li><a href="#prompt-4" style="color: inherit;">04. Stay Deleted</a></li>
+        </ol>
+        <div class="rail-note">
+          <strong>Privacy Rule:</strong> Your details stay on your computer. There's no account and no company in the middle. Requests go out from your own email.
+        </div>
+      </aside>
+
+      <!-- Main Article Body -->
+      <div class="guide-article">
+        <p>
+          This guide uses <strong>Delistd</strong>, a free, open-source tool (MIT licence) at <a href="https://github.com/drumandbytes/delistd" target="_blank" rel="noopener noreferrer">github.com/drumandbytes/delistd</a>, and Claude does the setup.
+        </p>
+
+        <!-- Results -->
+        <h2 id="results">My Results So Far</h2>
+
+        <div class="matrix-table-wrap">
+          <table class="rubric-table">
+            <thead>
+              <tr>
+                <th>Metric</th>
+                <th>Count</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>Data brokers in the tool</td><td><strong>1,125</strong></td></tr>
+              <tr><td>Delete requests emailed</td><td><strong>790</strong> (the rest go out over the next few days)</td></tr>
+              <tr><td>Brokers who replied and are processing it</td><td><strong>93</strong></td></tr>
+              <tr><td>Refused</td><td><strong>1</strong></td></tr>
+              <tr><td>Confirmation links clicked</td><td><strong>3</strong></td></tr>
+              <tr><td>Opt-out forms submitted</td><td><strong>5</strong></td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- What you need -->
+        <h2 id="requirements">What You Need</h2>
+        <ul>
+          <li>A Mac, Windows or Linux computer</li>
+          <li>An email account to send from. Gmail works.</li>
+          <li>About 20 minutes</li>
+          <li>Optional: Claude (Claude Code or Claude with computer access) to do the setup for you</li>
+        </ul>
+
+        <!-- How it works -->
+        <h2 id="how-it-works">How It Works, in Plain Words</h2>
+
+        <div class="byte-pipeline-card">
+          <div class="byte-pipeline-header">
+            <span>REMOVAL PIPELINE</span>
+            <span>YOU &rarr; YOUR EMAIL &rarr; BROKERS</span>
+          </div>
+          <div class="pipeline-flow">
+            <div class="pipeline-step">
+              <div class="step-num">STEP 01</div>
+              <div class="step-title">Enter Your Details Once</div>
+              <p>Name, email, address and phone. They are stored <strong>on your computer only</strong>. There's no account and no company in the middle.</p>
+            </div>
+            <div class="pipeline-arrow">&darr;</div>
+            <div class="pipeline-step">
+              <div class="step-num">STEP 02</div>
+              <div class="step-title">Email Every Broker a Legal Delete Request</div>
+              <p>GDPR Article 17 in the EU/UK, CCPA in California, or a general template, sent <strong>from your own email</strong>.</p>
+            </div>
+            <div class="pipeline-arrow">&darr;</div>
+            <div class="pipeline-step">
+              <div class="step-num">STEP 03</div>
+              <div class="step-title">Read and Sort the Replies</div>
+              <p>Each reply is sorted into done, needs a click, needs a form, or refused.</p>
+            </div>
+            <div class="pipeline-arrow">&darr;</div>
+            <div class="pipeline-step">
+              <div class="step-num">STEP 04</div>
+              <div class="step-title">Re-Send Every 25 Days</div>
+              <p>Each broker gets a new request <strong>25 days</strong> after its last one, so they can't quietly add you back.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="tech-callout">
+          <div class="tech-callout-header">Legal Deadline</div>
+          <p>By law, brokers have <strong>30&ndash;45 days</strong> to act, depending on where you live.</p>
+        </div>
+
+        <!-- Option A -->
+        <h2 id="option-a">Option A: Let Claude Do It (What I Did)</h2>
+        <p>
+          Paste these 4 prompts into Claude (Claude Code, or Claude with computer access), one at a time.
+        </p>
+
+        <h2 id="prompt-1">Prompt 1: Find Who's Selling You</h2>
+        <section class="guide-copy-block" aria-label="Prompt 1">
+          <div class="guide-copy-heading">
+            <span class="pass-pill">PROMPT 01</span>
+            <span class="heading-title">Discover &middot; Find Who's Selling You</span>
+            <button class="guide-copy-button" type="button" data-copy-target="prompt-1-text">Copy Prompt 1</button>
+          </div>
+          <pre class="guide-copy-scroll"><code id="prompt-1-text">Find every data broker selling my name, address and phone number. Show me what each site has on me and its opt-out link.</code></pre>
+          <p class="guide-copy-status" aria-live="polite"></p>
+        </section>
+
+        <h2 id="prompt-2">Prompt 2: Send the Delete Requests</h2>
+        <section class="guide-copy-block" aria-label="Prompt 2">
+          <div class="guide-copy-heading">
+            <span class="pass-pill">PROMPT 02</span>
+            <span class="heading-title">Request &middot; Send the Delete Requests</span>
+            <button class="guide-copy-button" type="button" data-copy-target="prompt-2-text">Copy Prompt 2</button>
+          </div>
+          <pre class="guide-copy-scroll"><code id="prompt-2-text">Install Delistd (github.com/drumandbytes/delistd). Read its code first and tell me if anything sends my data anywhere except my email provider and the brokers. Then set it up and send every one of them a delete request from my email. Do a dry run before the real send.</code></pre>
+          <p class="guide-copy-status" aria-live="polite"></p>
+        </section>
+
+        <h2 id="prompt-3">Prompt 3: The Forms</h2>
+        <section class="guide-copy-block" aria-label="Prompt 3">
+          <div class="guide-copy-heading">
+            <span class="pass-pill">PROMPT 03</span>
+            <span class="heading-title">Follow Up &middot; Forms &amp; Confirmation Links</span>
+            <button class="guide-copy-button" type="button" data-copy-target="prompt-3-text">Copy Prompt 3</button>
+          </div>
+          <pre class="guide-copy-scroll"><code id="prompt-3-text">If a site only takes forms, fill every opt-out form for me. Click every confirmation link the brokers email me. List anything that needs me, like a CAPTCHA.</code></pre>
+          <p class="guide-copy-status" aria-live="polite"></p>
+        </section>
+
+        <h2 id="prompt-4">Prompt 4: Stay Deleted</h2>
+        <section class="guide-copy-block" aria-label="Prompt 4">
+          <div class="guide-copy-heading">
+            <span class="pass-pill">PROMPT 04</span>
+            <span class="heading-title">Maintain &middot; Stay Deleted</span>
+            <button class="guide-copy-button" type="button" data-copy-target="prompt-4-text">Copy Prompt 4</button>
+          </div>
+          <pre class="guide-copy-scroll"><code id="prompt-4-text">Keep asking them every month until they delete me. Check my inbox for replies every 6 hours and re-send every 25 days. Tell me what's still pending each week.</code></pre>
+          <p class="guide-copy-status" aria-live="polite"></p>
+        </section>
+      </div>
+    </div>
+  </article>
+
+  <!-- Direct Email Contact Section -->
+  <section class="contact-section" id="contact">
+    <div class="contact-inner">
+      <p class="eyebrow" style="justify-content: center;">Direct Contact</p>
+      <h2>Questions about getting erased?</h2>
+      <p class="contact-desc">
+        If a broker refuses your request or the setup gets stuck, drop me an email.
+      </p>
+
+      <div class="contact-card">
+        <span class="contact-label">Email us at</span>
+        <a class="contact-email-link" href="mailto:support@jeystack.com?subject=ERASE%20Data%20Broker%20Guide%20Inquiry">support@jeystack.com</a>
+        <p class="contact-response-time">
+          <span class="pulse-dot"></span>
+          We typically respond within 24–48 hours.
+        </p>
+        <div class="contact-actions">
+          <a class="button button-primary" href="mailto:support@jeystack.com?subject=ERASE%20Data%20Broker%20Guide%20Inquiry">Send Email &rarr;</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="site-footer-inner">
+      <p>&copy; 2026 inJeyneer &middot; Built &amp; Maintained by Jey</p>
+      <p><a href="../../#guides">&larr; Return to Guides</a></p>
+    </div>
+  </footer>
+
+  <script src="../../main.js"></script>
+</body>
+</html>
